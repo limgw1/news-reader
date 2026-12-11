@@ -1,9 +1,8 @@
 # News Reader API proxy
 
 This Express service keeps `THENEWSAPI_TOKEN` on the server and exposes only
-the health check and news route used by the local web app. Vercel deployments
-use the serverless routes in the repository-root `api/` directory; both use
-the shared request implementation in `server/news.js`.
+the health check and news route used by the web app. Vercel deploys this
+Express app as the `server` service and routes `/api/*` traffic to it.
 
 ## Setup
 
