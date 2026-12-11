@@ -1,0 +1,17 @@
+node_modules/
+web/node_modules/
+server/node_modules/
+web/dist/
+dist/
+coverage/
+*.tsbuildinfo
+.vercel/
+.DS_Store
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+server/.env
+web/.env
+

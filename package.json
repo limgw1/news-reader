@@ -1,0 +1,19 @@
+{
+  "name": "news-reader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A focused, Flipboard-inspired news reader.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "server:dev": "npm --prefix server run dev",
+    "server:install": "npm install && npm install --prefix server && npm install --prefix web",
+    "web:dev": "npm --prefix web run dev",
+    "dev": "concurrently -k -n proxy,web -c green,blue \"npm:server:dev\" \"npm:web:dev\"",
+    "build": "npm run build --prefix web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
